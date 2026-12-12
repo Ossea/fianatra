@@ -1,0 +1,2 @@
+Main-Class: app.Main
+Class-Path: lib/sqlite-jdbc-3.46.0.0.jar lib/slf4j-api-1.7.36.jar

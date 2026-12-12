@@ -1,0 +1,403 @@
+BANQUE DE QUESTIONS DE FIANATRA
+Document de relecture : 44 questions, une par leçon et par matière.
+Les questions de Malagasy sont celles de l'étudiant, reprises telles quelles ;
+leurs explications citent des phrases de la leçon.
+Source des questions : src/app/QuestionsDeDepart.java
+
+==============================================================
+MATHÉMATIQUES
+==============================================================
+
+LEÇON : Statistiques descriptives et probabilités  (4 questions)
+
+  1. Une urne contient 5 boules rouges et 3 bleues. Quelle est la probabilité de tirer une boule rouge ?
+       A. 5 / 3
+       B. 3 / 8
+       C. 5 / 8
+       D. 1 / 2
+     Bonne réponse : C. 5 / 8
+     Explication   : Cas favorables sur cas possibles : 5 boules rouges sur 8 boules en tout, soit 5 / 8 = 0,625.
+
+  2. Quelle est la médiane de la série ordonnée 4, 6, 7, 9, 10, 12, 15, 18, 20 ?
+       A. 10
+       B. 9
+       C. 11,2
+       D. 12
+     Bonne réponse : A. 10
+     Explication   : La série compte 9 valeurs : la médiane est la 5ème (quatre valeurs avant, quatre après), c'est 10. Le nombre 11,2 est la moyenne.
+
+  3. Quelle mesure est la plus influencée par une valeur extrême très élevée ?
+       A. La médiane
+       B. L'écart interquartile
+       C. La moyenne
+       D. Le premier quartile
+     Bonne réponse : C. La moyenne
+     Explication   : La moyenne tient compte de toutes les valeurs, donc des extrêmes. La médiane les ignore.
+
+  4. Une probabilité peut-elle valoir 1,5 ?
+       A. Oui, si l'événement est très probable
+       B. Non : elle est toujours comprise entre 0 et 1
+       C. Oui, si on répète plusieurs fois l'expérience
+       D. Seulement pour un événement certain
+     Bonne réponse : B. Non : elle est toujours comprise entre 0 et 1
+     Explication   : Une probabilité est une proportion : elle reste comprise entre 0 (impossible) et 1 (certain).
+
+LEÇON : Le théorème de Thalès et sa réciproque  (4 questions)
+
+  1. Que faut-il pour pouvoir appliquer le théorème de Thalès ?
+       A. Un angle droit dans le triangle
+       B. Trois points alignés seulement
+       C. Deux triangles de même aire
+       D. Deux droites sécantes coupées par deux droites parallèles
+     Bonne réponse : D. Deux droites sécantes coupées par deux droites parallèles
+     Explication   : Le théorème exige deux conditions : des droites sécantes ET deux parallèles. Sans parallèles, il ne s'applique pas.
+
+  2. Une figure est réduite avec le coefficient 0,6. Par quel nombre son aire est-elle multipliée ?
+       A. 0,6
+       B. 0,36
+       C. 1,2
+       D. 0,216
+     Bonne réponse : B. 0,36
+     Explication   : Les longueurs sont multipliées par k, mais les aires par k² : 0,6² = 0,36.
+
+  3. On sait que (MN) // (BC), avec AM = 6 cm, AB = 8 cm et AC = 12 cm. Combien vaut AN ?
+       A. 6 cm
+       B. 8 cm
+       C. 9 cm
+       D. 16 cm
+     Bonne réponse : C. 9 cm
+     Explication   : AN / AC = AM / AB, donc AN = 12 × 6 / 8 = 9 cm.
+
+  4. Dans la réciproque de Thalès, quelle condition faut-il vérifier en plus de l'égalité des rapports ?
+       A. Les points sont alignés dans le même ordre
+       B. Le triangle est rectangle
+       C. Les angles sont égaux
+       D. Les côtés ont la même longueur
+     Bonne réponse : A. Les points sont alignés dans le même ordre
+     Explication   : La réciproque demande deux choses : l'égalité des rapports ET l'alignement des points dans le même ordre.
+
+==============================================================
+FRANÇAIS
+==============================================================
+
+LEÇON : Le lexique  (4 questions)
+
+  1. Lequel de ces mots est un homonyme de « sang » ?
+       A. cent
+       B. sage
+       C. sanglot
+       D. songe
+     Bonne réponse : A. cent
+     Explication   : Sang, sans, cent, s'en et sent se prononcent de la même façon mais ont un sens et une orthographe différents.
+
+  2. Quel est l'antonyme (le contraire) de « joli » ?
+       A. beau
+       B. grand
+       C. vaste
+       D. laid
+     Bonne réponse : D. laid
+     Explication   : Un antonyme est un mot de sens contraire : joli ≠ laid.
+
+  3. Comment appelle-t-on un mot formé à l'aide d'un préfixe ou d'un suffixe ?
+       A. un mot composé
+       B. un homonyme
+       C. un mot dérivé
+       D. un antonyme
+     Bonne réponse : C. un mot dérivé
+     Explication   : Un mot dérivé est formé d'un radical auquel on ajoute un préfixe ou un suffixe (terre : terrain, enterrer).
+
+  4. Lequel de ces mots est un mot composé ?
+       A. terrain
+       B. chaton
+       C. enterrement
+       D. grand-mère
+     Bonne réponse : D. grand-mère
+     Explication   : Un mot composé est formé de plusieurs mots qui existent déjà, ici « grand » et « mère ».
+
+LEÇON : La conjugaison : modes et valeurs de temps  (4 questions)
+
+  1. Dans la phrase « Je désire qu'il soit là », quel est le mode du verbe « soit » ?
+       A. indicatif
+       B. subjonctif
+       C. impératif
+       D. conditionnel
+     Bonne réponse : B. subjonctif
+     Explication   : Le subjonctif exprime l'idée d'incertitude et de possibilité, ou un souhait.
+
+  2. Dans « Le ciel était bleu », quelle est la valeur de l'imparfait ?
+       A. une action brève et soudaine
+       B. un ordre
+       C. une description
+       D. un fait d'avenir
+     Bonne réponse : C. une description
+     Explication   : L'imparfait exprime une description, une habitude ou une action secondaire à l'arrière-plan du récit.
+
+  3. Quel temps exprime une succession d'actions dans le passé (temps de récit) ?
+       A. le passé composé
+       B. le futur simple
+       C. le passé simple
+       D. l'imparfait
+     Bonne réponse : C. le passé simple
+     Explication   : Le passé simple exprime un fait complètement fini, une succession d'actions ou un fait bref et soudain.
+
+  4. Dans la phrase « Marchez lentement ! », quel est le mode du verbe « marchez » ?
+       A. le subjonctif
+       B. l'impératif
+       C. le conditionnel
+       D. l'indicatif
+     Bonne réponse : B. l'impératif
+     Explication   : L'impératif exprime essentiellement un ordre, un conseil et une défense, comme dans « Marchez lentement ! » ou « Ne me touche pas ».
+
+==============================================================
+HISTOIRE-GÉOGRAPHIE
+==============================================================
+
+LEÇON : La Guerre froide  (4 questions)
+
+  1. Que désigne l'expression « Guerre froide » ?
+       A. Une guerre menée en hiver
+       B. L'affrontement entre les USA et l'URSS, sans guerre déclarée entre eux
+       C. Une guerre entre l'Allemagne et la France
+       D. La guerre de Corée uniquement
+     Bonne réponse : B. L'affrontement entre les USA et l'URSS, sans guerre déclarée entre eux
+     Explication   : La Guerre froide (1947-1991) est l'affrontement entre deux modèles, sans guerre déclarée entre les deux Grands.
+
+  2. Quelle alliance militaire occidentale naît en 1949 ?
+       A. Le pacte de Varsovie
+       B. Le Comecon
+       C. Le Kominform
+       D. L'OTAN
+     Bonne réponse : D. L'OTAN
+     Explication   : L'OTAN naît en 1949. Le pacte de Varsovie, son équivalent du bloc soviétique, date de 1955.
+
+  3. En quelle année le mur de Berlin s'ouvre-t-il ?
+       A. 1948
+       B. 1961
+       C. 1989
+       D. 1991
+     Bonne réponse : C. 1989
+     Explication   : 1948 : blocus de Berlin. 1961 : construction du mur. 1989 : son ouverture. 1991 : disparition de l'URSS.
+
+  4. Que désigne l'« équilibre de la terreur » ?
+       A. Chaque camp peut détruire l'autre, donc aucun n'attaque
+       B. Une guerre qui oppose directement les deux Grands
+       C. Le blocus de Berlin en 1948
+       D. La construction du mur de Berlin
+     Bonne réponse : A. Chaque camp peut détruire l'autre, donc aucun n'attaque
+     Explication   : Avec la course aux armements, chacun peut détruire l'autre : l'attaque directe devient irrationnelle.
+
+LEÇON : Les deux guerres mondiales  (4 questions)
+
+  1. Quelle différence y a-t-il entre l'armistice de 1918 et le traité de Versailles de 1919 ?
+       A. L'armistice suspend les combats ; le traité règle les conditions de la paix
+       B. Il n'y en a aucune, c'est le même événement
+       C. Le traité précède l'armistice
+       D. L'armistice est signé en 1939
+     Bonne réponse : A. L'armistice suspend les combats ; le traité règle les conditions de la paix
+     Explication   : Un armistice suspend les combats ; un traité de paix en règle les conditions et met fin juridiquement à la guerre. Sept mois les séparent.
+
+  2. Quelle bataille de 1916 est le symbole de la guerre d'usure ?
+       A. La Marne
+       B. Verdun
+       C. Waterloo
+       D. Stalingrad
+     Bonne réponse : B. Verdun
+     Explication   : Verdun dure dix mois : des pertes immenses pour un front qui ne bouge presque pas.
+
+  3. Quelles sont les quatre mobilisations d'une guerre totale ?
+       A. Militaire, religieuse, sportive et agricole
+       B. Économique, médicale, maritime et aérienne
+       C. Militaire, économique, humaine et idéologique
+       D. Humaine, culturelle, artistique et scolaire
+     Bonne réponse : C. Militaire, économique, humaine et idéologique
+     Explication   : Une guerre totale est à la fois militaire, économique, humaine et idéologique.
+
+  4. Quelle est la date du D-Day, le débarquement allié en Normandie ?
+       A. 8 mai 1945
+       B. 25 août 1944
+       C. 11 novembre 1918
+       D. 6 juin 1944
+     Bonne réponse : D. 6 juin 1944
+     Explication   : D-Day : 6 juin 1944. Paris est libéré le 25 août 1944, et l'Allemagne capitule le 8 mai 1945.
+
+==============================================================
+PHYSIQUE-CHIMIE
+==============================================================
+
+LEÇON : Introduction à la chimie organique  (4 questions)
+
+  1. Combien de liaisons un atome de carbone établit-il toujours dans une molécule ?
+       A. 2
+       B. 4
+       C. 6
+       D. 1
+     Bonne réponse : B. 4
+     Explication   : Un carbone établit 4 liaisons, un oxygène 2 et un hydrogène 1.
+
+  2. Quelle est la formule brute du propane ?
+       A. CH4
+       B. C2H6
+       C. C3H8
+       D. C4H10
+     Bonne réponse : C. C3H8
+     Explication   : Le préfixe prop- signifie 3 carbones. La formule des alcanes est CnH2n+2 : 2 × 3 + 2 = 8 hydrogènes, soit C3H8.
+
+  3. Quel produit fait se troubler l'eau de chaux ?
+       A. Le dioxyde de carbone
+       B. L'eau
+       C. Le dioxygène
+       D. Le monoxyde de carbone
+     Bonne réponse : A. Le dioxyde de carbone
+     Explication   : L'eau de chaux se trouble en présence de dioxyde de carbone. Le sulfate de cuivre anhydre, lui, bleuit en présence d'eau.
+
+  4. On brûle 16 g de méthane avec 64 g de dioxygène, et il se forme 44 g de dioxyde de carbone. Quelle masse d'eau se forme ?
+       A. 20 g
+       B. 80 g
+       C. 124 g
+       D. 36 g
+     Bonne réponse : D. 36 g
+     Explication   : La masse se conserve : 16 + 64 = 80 g de réactifs, donc 80 − 44 = 36 g d'eau.
+
+==============================================================
+MALAGASY
+==============================================================
+
+LEÇON : Ny marina  (4 questions)
+
+  1. Inona no atao hoe marina ara-kevi-teny ?
+       A. Toe-javatra tsy eken'ny besinimaro.
+       B. Toe-javatra eken'ny besinimaro na misy porofo tsy azo lavina.
+       C. Zavatra tsy azo hazavaina.
+       D. Hevitra miankina amin'ny tombontsoan'ny olona iray.
+     Bonne réponse : B. Toe-javatra eken'ny besinimaro na misy porofo tsy azo lavina.
+     Explication   : Dans la leçon : « Ny marina dia ilazana ny toe-javatra iarahan'ny besinimaro manaiky. » et « Ny marina ihany koa dia ilazana ny toe-javatra misy porofo tsy azo lavina »
+
+  2. Inona no dikan'ny hoe « Marim-pototra » ?
+       A. Zavatra tsy azo antoka.
+       B. Zavatra tsy mitombina.
+       C. Zavatra azo antoka, azo porofoina ary mitombina.
+       D. Zavatra tsy misy porofo.
+     Bonne réponse : C. Zavatra azo antoka, azo porofoina ary mitombina.
+     Explication   : Dans la leçon : « Marim-pototra: azo antoka, azo porofoina, mitombina »
+
+  3. Iza amin'ireto no mamaritra tsara ny atao hoe « Olo-marina » ?
+       A. Olona manara-dalàna, tsy mandainga ary tsy mamitaka.
+       B. Olona manararaotra ny hafa.
+       C. Olona tsy miraharaha ny adidiny.
+       D. Olona tsy mitazona ny teny nomeny.
+     Bonne réponse : A. Olona manara-dalàna, tsy mandainga ary tsy mamitaka.
+     Explication   : Dans la leçon : « Olo-marina: olona manara-dalana, manaraka ny tokony ho izy, tsy mandainga, tsy mamitaka »
+
+  4. Iza amin'ireto no anisan'ny fototra iorenan'ny marina ?
+       A. Ny fanararaotana ny hafa.
+       B. Ny fanajana ny adidy aman'andraikitra.
+       C. Ny fandikana ny lalàna.
+       D. Ny fanaovana fitaka.
+     Bonne réponse : B. Ny fanajana ny adidy aman'andraikitra.
+     Explication   : Dans la leçon, parmi les fondements du vrai (« Fototra iorenan'ny marina ») : « Fanatanterahana ny adidy aman'andraikitra »
+
+LEÇON : Ny rariny  (4 questions)
+
+  1. Inona no atao hoe rariny ara-piarahamonina ?
+       A. Fametrahana ny tsirairay amin'ny toerana tokony hisy azy arakaraka ny toetrany sy ny zava-bitany.
+       B. Fanomezana tombontsoa ho an'ny olona iray ihany.
+       C. Fanavahana ny olona araka ny hareny.
+       D. Fanaovana izay tian'ny olona tsirairay.
+     Bonne réponse : A. Fametrahana ny tsirairay amin'ny toerana tokony hisy azy arakaraka ny toetrany sy ny zava-bitany.
+     Explication   : Dans la leçon : « Fametrahana ny tsirairay amin'ny toerana tokony hisy azy arakaraka ny toetrany, ny zava-bitany »
+
+  2. Inona no atao hoe « Marimaritra iraisana » ?
+       A. Fanapahan-kevitra manome vahana ny olona iray.
+       B. Fanatsoahana hevitra iray ifanarahana, izay tsy mitongilana na miandany amin'olona iray.
+       C. Fanapahan-kevitra tsy misy fifanarahana.
+       D. Fanaovana zavatra tsy misy antony.
+     Bonne réponse : B. Fanatsoahana hevitra iray ifanarahana, izay tsy mitongilana na miandany amin'olona iray.
+     Explication   : Dans la leçon : « Marimaritra iraisana : Fanatsoahana hevitra iray ifanarahana izay tsy mitongilana na miandany aminʼny sokajinʼolona na tombontsoanʼolona iray. »
+
+  3. Iza no mametraka ny rariny araka ny fanamarihana ao amin'ny lesona ?
+       A. Ny ankizy ihany.
+       B. Ny mpivarotra ihany.
+       C. Ny mpitsara, ny fiarahamonina, ny mpitan-kazomanga, ny tangalamena ary ny olo-be.
+       D. Ny mpitondra fanjakana ihany.
+     Bonne réponse : C. Ny mpitsara, ny fiarahamonina, ny mpitan-kazomanga, ny tangalamena ary ny olo-be.
+     Explication   : Dans la leçon (FANAMARIHANA) : « Ny mpitsara (fiarahamonina, mpitan-kazomanga, tangalamena, ny olo-be, ... ) no mametraka ny rariny »
+
+  4. Iza amin'ireto no anisan'ny toetry ny rariny ?
+       A. Samy manana ny rariny ny isam-batan'olona.
+       B. Mitovy foana ny fiheveran'ny olona rehetra ny rariny.
+       C. Mora ajoro foana ny rariny.
+       D. Tsy misy ifandraisany amin'ny fiarahamonina ny rariny.
+     Bonne réponse : A. Samy manana ny rariny ny isam-batan'olona.
+     Explication   : Dans la leçon (« Ny toetry ny rariny ») : « Samy manana ny rariny ny isam-batanʼolona »
+
+==============================================================
+ANGLAIS
+==============================================================
+
+LEÇON : Vocabulaire : la ville, les transports et l'environnement  (4 questions)
+
+  1. Que faut-il savoir sur l'expression « public transport » ?
+       A. On écrit toujours « public transports »
+       B. On dit « a public transport »
+       C. Elle est indénombrable : jamais de -s
+       D. Elle prend un pluriel avec « two »
+     Bonne réponse : C. Elle est indénombrable : jamais de -s
+     Explication   : Public transport est indénombrable en anglais britannique. En revanche, traffic jam se compte : two traffic jams.
+
+  2. Quel mot anglais désigne le trajet domicile-travail quotidien ?
+       A. commute
+       B. outskirts
+       C. landfill
+       D. smog
+     Bonne réponse : A. commute
+     Explication   : Un commute est le trajet domicile-travail ; celui qui le fait est un commuter. Les outskirts sont la périphérie.
+
+  3. Que signifie « carbon footprint » ?
+       A. La taille d'une ville
+       B. L'empreinte carbone
+       C. Une piste cyclable
+       D. Un embouteillage
+     Bonne réponse : B. L'empreinte carbone
+     Explication   : Le carbon footprint est la quantité de gaz à effet de serre qu'une activité, une personne ou une ville émet.
+
+  4. Qu'évoque le plus souvent une « suburb » en anglais ?
+       A. Un quartier d'affaires
+       B. Une zone industrielle
+       C. Une banlieue populaire
+       D. Des maisons avec jardin, habitées par des familles aisées
+     Bonne réponse : D. Des maisons avec jardin, habitées par des familles aisées
+     Explication   : Une suburb anglophone est le plus souvent résidentielle et aisée : c'est l'inverse de la connotation française de « banlieue ».
+
+LEÇON : La voix passive (passive voice)  (4 questions)
+
+  1. Quelle phrase est correcte au passif, au futur ?
+       A. The book will written.
+       B. The book will be written.
+       C. The book is will written.
+       D. The book will been written.
+     Bonne réponse : B. The book will be written.
+     Explication   : Le passif se forme avec be + past participle. Après un modal comme will, on écrit toujours be : will be written.
+
+  2. Comment dit-on « They gave me a prize » au passif, avec la personne en sujet ?
+       A. A prize gave me.
+       B. I have gave a prize.
+       C. I was given a prize.
+       D. I am give a prize.
+     Bonne réponse : C. I was given a prize.
+     Explication   : Give a deux compléments, donc deux passifs. L'anglais préfère mettre la personne en sujet : I was given a prize.
+
+  3. Quelle est la forme du present perfect passif du verbe « write » ?
+       A. is being written
+       B. was written
+       C. will be written
+       D. has been written
+     Bonne réponse : D. has been written
+     Explication   : Present perfect passif : has been written. Seul be change de temps, le participe reste invariable.
+
+  4. Dans quel cas vaut-il mieux éviter le passif ?
+       A. Dans la presse
+       B. Quand l'agent est le cœur de l'information
+       C. Dans un règlement
+       D. Dans un compte rendu scientifique
+     Bonne réponse : B. Quand l'agent est le cœur de l'information
+     Explication   : Le passif déplace l'attention : si l'auteur de l'action est le cœur de l'information, mieux vaut la voix active.

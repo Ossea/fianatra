@@ -1,0 +1,26 @@
+DOSSIER lib : bibliothèques externes (fichiers .jar)
+
+Fianatra a besoin de DEUX fichiers pour sauvegarder les données dans la base SQLite :
+
+  1. sqlite-jdbc-3.46.0.0.jar   (le pilote SQLite pour Java, de org.xerial)
+     https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.46.0.0/sqlite-jdbc-3.46.0.0.jar
+
+  2. slf4j-api-1.7.36.jar       (petite bibliothèque dont le pilote a besoin)
+     https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar
+
+COMMENT FAIRE (une seule fois, avec Internet)
+  - Ouvrez chaque lien dans votre navigateur : le téléchargement démarre.
+  - Placez les deux fichiers .jar DANS ce dossier lib (à côté de ce fichier).
+  - Eclipse : clic droit sur le projet > Build Path > Configure Build Path > Libraries
+    > Classpath > Add JARs... > choisissez les deux fichiers de lib > Apply and Close.
+  - VS Code et compiler_et_lancer.bat : rien à faire, les .jar sont détectés tout seuls.
+
+Ensuite, l'application fonctionne HORS LIGNE : plus aucun accès à Internet n'est nécessaire.
+
+REMARQUES
+  - Au lancement, Java peut afficher un message "SLF4J: ..." dans la console : il est
+    sans gravité et n'empêche pas la sauvegarde.
+  - Si les fichiers manquent, l'application démarre quand même mais affiche :
+    "Pilote SQLite introuvable" et ne sauvegarde rien.
+  - Pour vérifier que tout est en place : lancez src/app/TestBaseDeDonnees.java.
+    Il doit se terminer par "TOUS LES TESTS DE LA BASE DE DONNÉES SONT RÉUSSIS".
